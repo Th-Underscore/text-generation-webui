@@ -98,6 +98,16 @@ loaders_and_params = OrderedDict({
         'mamba_cache_mode',
         'extra_flags',
         'vllm_info',
+    ],
+    'ReVolta': [
+        'ctx_size',
+        'tensor_parallel_size',
+        'gpu_memory_utilization',
+        'max_num_seqs',
+        'max_num_batched_tokens',
+        'gpu_devices',
+        'extra_flags',
+        'vllm_info',
     ]
 })
 
@@ -277,6 +287,21 @@ loaders_samplers = {
         'seed',
     },
     '1Cat-vLLM': {
+        'temperature',
+        'top_p',
+        'top_k',
+        'min_p',
+        'repetition_penalty',
+        'frequency_penalty',
+        'presence_penalty',
+        'no_repeat_ngram_size',
+        'auto_max_new_tokens',
+        'ban_eos_token',
+        'add_bos_token',
+        'skip_special_tokens',
+        'seed',
+    },
+    'ReVolta': {
         'temperature',
         'top_p',
         'top_k',
